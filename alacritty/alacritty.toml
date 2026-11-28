@@ -19,4 +19,5 @@ hide_when_typing = false
 [keyboard]
 bindings = [
   { key = 93, mods = "Option", chars = "\\" },
+  { key = "Return", mods = "Shift", chars = "\u001B\r" },
 ]
