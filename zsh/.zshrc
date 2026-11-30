@@ -19,6 +19,8 @@ case "$OSTYPE" in
     # Java
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-25-full.jdk/Contents/Home
     export PATH=$PATH:$JAVA_HOME/bin
+    # Ruby
+    export PATH=$PATH:/opt/homebrew/lib/ruby/gems/4.0.0/bin
     ;;
 
   linux*)
