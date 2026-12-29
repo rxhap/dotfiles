@@ -1,0 +1,5 @@
+[[language]]
+name = "go"
+auto-format = true
+language-servers = ["gopls", "golangci-lint2-langserver"]
+formatter = { command = "goimports" }
