@@ -15,6 +15,10 @@ size = 13
 
 [mouse]
 hide_when_typing = false
+bindings = [
+  { mouse = "WheelUp", mode = "Alt", action = "None" },
+  { mouse = "WheelDown", mode = "Alt", action = "None" },
+]
 
 [keyboard]
 bindings = [
